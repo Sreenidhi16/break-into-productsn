@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Break Into Product | Your PM/BA/PO Mentor</title>
-<meta name="description" content="Personalized 1:1 mentorship for career switchers, interview preppers, and product professionals looking to level up.">
+<meta name="description" content="Personalized 1:1 mentorship in a structured 5-session program for career switchers, interview preppers, and product professionals, with a strong AI product management flavour.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,700;0,9..144,900;1,9..144,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -463,8 +463,23 @@
     margin-bottom: 6px; margin-top: 8px;
   }
   .timeline-content p { font-size: 0.87rem; color: var(--muted); line-height: 1.55; }
+  .timeline-content ul { list-style: none; margin-top: 10px; display: flex; flex-direction: column; gap: 5px; }
+  .timeline-content li { font-size: 0.84rem; color: var(--muted); line-height: 1.5; padding-left: 16px; position: relative; }
+  .timeline-content li::before { content: '•'; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
+  .timeline-hw {
+    margin-top: 12px; font-size: 0.82rem; line-height: 1.5; color: var(--ink);
+    background: var(--cream); border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px;
+  }
+  .timeline-hw strong { color: var(--accent); }
+  .program-goal {
+    margin-top: 20px; font-size: 0.92rem; line-height: 1.6; color: var(--ink);
+    background: var(--cream); border: 1px solid var(--border); border-left: 3px solid var(--accent);
+    border-radius: 10px; padding: 14px 18px;
+  }
+  .program-next { margin-top: 4px; font-size: 0.9rem; color: var(--muted); line-height: 1.6; }
+  .program-next strong { color: var(--ink); }
 
-  .blueprint-right { padding-top: 40px; }
+  .blueprint-right { padding-top: 40px; position: sticky; top: 100px; }
 
   .concept-pill {
     background: var(--cream); border: 1px solid var(--border);
@@ -934,7 +949,7 @@
     .offering-card { padding: 24px; }
 
     .blueprint-inner { grid-template-columns: 1fr; gap: 40px; }
-    .blueprint-right { padding-top: 0; }
+    .blueprint-right { padding-top: 0; position: static; }
 
     .oon-grid { grid-template-columns: 1fr; gap: 36px; }
     .oon-pills { gap: 8px; }
@@ -999,7 +1014,7 @@
         Break into <em>Product.</em><br>Level up in it.
       </h1>
       <p class="hero-sub">
-        1:1 mentorship by <strong>Sreenidhi Chandar</strong> — for professionals switching roles, and experienced folks levelling up in PM, PO & BA careers. Real frameworks, AI tools, and hands-on practice.
+        1:1 mentorship by <strong>Sreenidhi Chandar</strong> — a structured 5-session program for professionals switching roles, and experienced folks levelling up in PM, PO & BA careers, with a strong AI product flavour. Real frameworks, AI tools, and hands-on practice.
       </p>
 
       <div class="hero-promise">
@@ -1124,6 +1139,38 @@
         </div>
       </div>
 
+      <!-- TESTIMONIAL 5 — Business Analyst to AI Business Analyst -->
+      <div class="review-card">
+        <div class="review-source">
+          <span class="source-badge whatsapp">💬 Mentee feedback</span>
+        </div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"The session was really useful and insightful. I was looking to switch my career from Business Analyst to AI Business Analyst but wasn't sure where to start. Your session gave me a clear understanding of how AI Business Analysis works in the current market and how to move forward.<br><br>Thank you for the wonderful guidance. You are truly a great mentor! Looking forward to learning more from you."</p>
+        <div class="review-author">
+          <div class="review-avatar">M</div>
+          <div>
+            <div class="review-name">Mentee · Business Analyst → AI Business Analyst</div>
+            <div class="review-role">Gained a clear path into AI Business Analysis</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TESTIMONIAL 6 — ongoing sessions, patient and practical -->
+      <div class="review-card">
+        <div class="review-source">
+          <span class="source-badge whatsapp">💬 Mentee feedback</span>
+        </div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"I’ve really enjoyed sessions so far your practical examples and feedback have helped me approaching problems more thoughtfully i especially appreciate how patient you are with my questions even tho they'll are most baisc and how you tailor the sessions to my needs looking forward to learn more 😄"</p>
+        <div class="review-author">
+          <div class="review-avatar">M</div>
+          <div>
+            <div class="review-name">Mentee · Ongoing sessions</div>
+            <div class="review-role">Practical examples, patient and tailored feedback</div>
+          </div>
+        </div>
+      </div>
+
     </div>
 
     <!-- PREPLACED BADGE -->
@@ -1242,7 +1289,7 @@
   <div class="section-inner">
     <span class="section-label">What I Offer</span>
     <h2 class="section-title">Pick the session<br>that fits your need</h2>
-    <p class="section-sub">All sessions are 1:1, personalized, and come with curated resources and frameworks you can use immediately.</p>
+    <p class="section-sub">All sessions are 1:1, personalized, and come with curated resources and frameworks you can use immediately. Looking for the full journey? See the 5-session program below.</p>
 
     <div class="offerings-grid">
       <div class="offering-card">
@@ -1323,58 +1370,101 @@
       <div>
         <span class="section-label">My Approach</span>
         <h2 class="section-title">A real program, not just a chat</h2>
-        <p class="section-sub">Every mentee goes through a structured journey. Here's what a typical Month 1 looks like.</p>
+        <p class="section-sub">A structured 5-session plan: 1 discovery session + 4 working sessions, with homework after every session. Here's what a typical plan looks like, adapted to your background.</p>
+        <div class="program-goal"><strong>Goal:</strong> move into a core Product Manager role, with a strong flavour of AI product management.</div>
 
         <div class="timeline">
           <div class="timeline-item">
             <div class="timeline-dot">1</div>
             <div class="timeline-content">
-              <h4>Planning Session</h4>
-              <p>I map your goals, current state, and expectations. I understand exactly where you are and where you want to go.</p>
+              <h4>Session 1 · Discovery and Plan</h4>
+              <p>We map where you are today and where you want to go, and get a first taste of PM thinking.</p>
+              <ul>
+                <li>What a PM does versus your current role: owning the problem and the outcome, influencing without authority, working with engineering and design</li>
+                <li>Introduction matters: building your narrative</li>
+                <li>The roadmap for the next 4 sessions</li>
+                <li>A first taste of PM thinking with the Walmart Sparky case</li>
+                <li>You share your updated resume, I share starter materials</li>
+                <li>A first look at the tools: Jira, Figma and Confluence</li>
+              </ul>
+              <div class="timeline-hw"><strong>Homework 1:</strong> Complete the Sparky case task (shared as a separate doc). Written answers, 1 page maximum.</div>
             </div>
           </div>
           <div class="timeline-item">
             <div class="timeline-dot">2</div>
             <div class="timeline-content">
-              <h4>Fundamentals — Role Clarity</h4>
-              <p>Deep dive into PM vs PO vs BA, product vs service, real day-to-day life. No fluff, just ground truth.</p>
+              <h4>Session 2 · Product Thinking: User, Problem, Metrics</h4>
+              <p>Learn to start from the user problem, not the solution.</p>
+              <ul>
+                <li>Review of your Sparky case answers</li>
+                <li>Starting from the user problem, not the solution (the most common habit career switchers need to unlearn)</li>
+                <li>User discovery basics: interviews, jobs to be done, problem statements, customer centricity</li>
+                <li>Success metrics: primary metric, guardrail metrics, leading versus lagging</li>
+                <li>Turning your current strengths into PM strengths</li>
+              </ul>
+              <div class="timeline-hw"><strong>Homework 2:</strong> Pick an app you use daily and write a one-page teardown: who the user is, what problem it solves, 3 improvements, and how you would measure each. Then pick an AI use case and come up with a PRD, a design prototype and success metrics.</div>
             </div>
           </div>
           <div class="timeline-item">
             <div class="timeline-dot">3</div>
             <div class="timeline-content">
-              <h4>Frameworks + Documentation</h4>
-              <p>Agile, user stories, INVEST principle, DoR/DoD, story points, PRD documents. You leave with real documents and templates.</p>
+              <h4>Session 3 · Building and Prioritising</h4>
+              <p>Turn ideas into a clear, prioritised plan.</p>
+              <ul>
+                <li>Review of your teardown</li>
+                <li>Prioritisation frameworks (RICE, impact versus effort) and saying no</li>
+                <li>Writing a simple PRD: problem, goals, user stories, scope, success metrics</li>
+                <li>Roadmaps and working with engineering, design and stakeholders</li>
+                <li>How a product moves from idea to launch to iteration</li>
+              </ul>
+              <div class="timeline-hw"><strong>Homework 3:</strong> For the same AI use case, come up with a go-to-market (GTM) strategy.</div>
             </div>
           </div>
           <div class="timeline-item">
             <div class="timeline-dot">4</div>
             <div class="timeline-content">
-              <h4>Case Studies & Live Practice</h4>
-              <p>Product case studies — invoice management, e-commerce, quick commerce, fintech, privacy-first products and global consumer brands. You solve them, I coach your thinking.</p>
+              <h4>Session 4 · The AI PM Flavour</h4>
+              <p>Understand how AI products differ and how to build them responsibly.</p>
+              <ul>
+                <li>Review of your PRD</li>
+                <li>How AI products differ: probabilistic outputs, accuracy and hallucinations, evals, guardrails, feedback loops</li>
+                <li>Basics you must know: LLMs, RAG, agents, build versus partner</li>
+                <li>Designing for trust: citations, confirmations, human-in-the-loop, and when the AI should step back</li>
+                <li>Revisiting Sparky as an AI product example</li>
+              </ul>
+              <div class="timeline-hw"><strong>Homework 4:</strong> Use 2 AI products (for example ChatGPT, Claude, Rufus or Perplexity). Write a short note on where each one fails, what guardrail you would add, and how you would measure quality.</div>
             </div>
           </div>
           <div class="timeline-item">
             <div class="timeline-dot">5</div>
             <div class="timeline-content">
-              <h4>Mock Interviews + Job Applications</h4>
-              <p>Full mock rounds, resume review, job application review, and feedback. You leave interview-ready.</p>
+              <h4>Session 5 · Positioning and Getting Hired</h4>
+              <p>Package your work and get interview-ready.</p>
+              <ul>
+                <li>Review of your AI product note</li>
+                <li>Reframing your resume and LinkedIn for product</li>
+                <li>Building a portfolio: Sparky answers, teardown, PRD and AI note as proof of work</li>
+                <li>Interview prep: product sense, metrics, prioritisation, AI product questions</li>
+                <li>One case study and a full mock interview</li>
+                <li>Target roles: APM, associate PM, or PM roles where your background is an edge</li>
+              </ul>
             </div>
           </div>
         </div>
+        <p class="program-next"><strong>Next step:</strong> apply to your target roles, with a follow-up check-in 4 weeks later.</p>
       </div>
 
       <div class="blueprint-right">
         <span class="section-label">What You'll Learn</span>
         <h3 style="font-family:'Fraunces',serif;font-size:1.4rem;font-weight:700;margin:12px 0 24px;letter-spacing:-0.02em;">Real skills. Real tools.<br>Real confidence.</h3>
 
-        <div class="concept-pill"><span class="icon">📋</span><div><strong>User Stories, Acceptance Criteria & Agile</strong><span>INVEST, Given-When-Then, Sprints, Story Points, Retros, Kanban</span></div></div>
-        <div class="concept-pill"><span class="icon">🔭</span><div><strong>Product Discovery & Strategy</strong><span>Product discovery, value proposition, product strategy & roadmapping</span></div></div>
-        <div class="concept-pill"><span class="icon">🎯</span><div><strong>Prioritisation Techniques</strong><span>MoSCoW, Pareto Rule, Golden Triangle</span></div></div>
-        <div class="concept-pill"><span class="icon">🔌</span><div><strong>Technical Lens</strong><span>APIs (GET/POST/PATCH), Postman, Figma, Balsamiq</span></div></div>
-        <div class="concept-pill"><span class="icon">📊</span><div><strong>OKRs & Metrics</strong><span>Objective setting, Key Results, BRDs, FRDs</span></div></div>
-        <div class="concept-pill"><span class="icon">🤖</span><div><strong>AI in Day-to-Day Product</strong><span>ChatGPT/Claude for PRDs, research, and roadmaps</span></div></div>
-        <div class="concept-pill"><span class="icon">🛠️</span><div><strong>Tools: JIRA, Confluence, Miro</strong><span>The actual tools you'll use on your first day</span></div></div>
+        <div class="concept-pill"><span class="icon">🧠</span><div><strong>Product Thinking</strong><span>User discovery, jobs to be done, problem statements, primary & guardrail metrics</span></div></div>
+        <div class="concept-pill"><span class="icon">📋</span><div><strong>PRDs, Prioritisation & Roadmaps</strong><span>RICE, impact vs effort, user stories, scope, working with engineering & design</span></div></div>
+        <div class="concept-pill"><span class="icon">🤖</span><div><strong>AI Product Management</strong><span>LLMs, RAG, agents, evals, guardrails, hallucinations, human-in-the-loop</span></div></div>
+        <div class="concept-pill"><span class="icon">🚀</span><div><strong>From PRD to Go-To-Market</strong><span>Take one AI use case from PRD and prototype through to a GTM strategy</span></div></div>
+        <div class="concept-pill"><span class="icon">🛠️</span><div><strong>Tools: Jira, Figma, Confluence</strong><span>The actual tools you'll use on your first day</span></div></div>
+        <div class="concept-pill"><span class="icon">🗂️</span><div><strong>A Proof-of-Work Portfolio</strong><span>Case answers, teardown, PRD and AI note you can show in interviews</span></div></div>
+        <div class="concept-pill"><span class="icon">🎯</span><div><strong>Positioning & Interview Prep</strong><span>Resume and LinkedIn reframing, case study and a full mock interview</span></div></div>
       </div>
     </div>
   </div>
