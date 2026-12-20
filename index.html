@@ -1022,27 +1022,10 @@
     padding: 18px 24px; font-size: 0.9rem; color: var(--muted); line-height: 1.6;
   }
   .ws-format strong { color: var(--ink); }
-  .ws-homework {
-    margin-top: 20px; background: white; border: 1px solid var(--border);
-    border-radius: 20px; padding: 28px;
-  }
-  .ws-homework h3 { font-family: 'Fraunces', serif; font-weight: 700; font-size: 1.25rem; margin-bottom: 6px; }
-  .ws-homework > p { font-size: 0.9rem; color: var(--muted); line-height: 1.6; margin-bottom: 16px; }
-  .ws-table-wrap { overflow-x: auto; }
-  .ws-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; min-width: 520px; }
-  .ws-table th {
-    text-align: left; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em;
-    color: var(--muted); font-weight: 600; padding: 8px 12px; border-bottom: 1px solid var(--border);
-  }
-  .ws-table td { padding: 10px 12px; color: var(--muted); line-height: 1.5; border-bottom: 1px solid var(--border); vertical-align: top; }
-  .ws-table td:first-child { color: var(--ink); font-weight: 600; white-space: nowrap; }
-  .ws-table tr:last-child td { border-bottom: none; }
-  .ws-submit { margin-top: 14px; font-size: 0.88rem; color: var(--muted); line-height: 1.6; }
-  .ws-submit strong { color: var(--ink); }
   .ws-cta { margin-top: 32px; }
   @media(max-width:700px){
     .workshop-grid { grid-template-columns: 1fr; }
-    .ws-card, .ws-homework { padding: 22px; }
+    .ws-card { padding: 22px; }
   }
 </style>
 </head>
@@ -1582,24 +1565,6 @@
     </div>
 
     <div class="ws-format"><strong>Every hour follows the same rhythm:</strong> 10 min hook and recap · 15 min concepts with everyday examples · 15 min applied exercise · 15 min hands-on · 5 min recap.</div>
-
-    <div class="ws-homework">
-      <h3>Homework: use AI at every stage of the SDLC</h3>
-      <p>Pick a feature, such as a "Where is my order?" tracker, and work through it hands-on, not by reading.</p>
-      <div class="ws-table-wrap">
-        <table class="ws-table">
-          <thead><tr><th>Stage</th><th>Ask AI to produce</th><th>What to check</th></tr></thead>
-          <tbody>
-            <tr><td>Requirements</td><td>PRD, 8 user stories, acceptance criteria</td><td>Invented requirements; vague criteria</td></tr>
-            <tr><td>Design</td><td>User flow plus edge cases: late, lost, wrong address</td><td>Missing states and unhappy paths</td></tr>
-            <tr><td>Build</td><td>Simple prototype (HTML page or spreadsheet mock)</td><td>Does it actually run?</td></tr>
-            <tr><td>Test</td><td>15 test cases and 10 eval questions for the assistant</td><td>Add 3 cases AI missed</td></tr>
-            <tr><td>Release</td><td>Release notes, FAQ, support reply, KPI list</td><td>Claims you cannot prove</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="ws-submit"><strong>Submit one page:</strong> the prompts you used, your outputs after your edits, and an "AI got wrong" log with one entry per stage, plus what you would do differently.</p>
-    </div>
 
     <button class="btn-primary ws-cta" onclick="openModal()">I'm Interested in the Workshop →</button>
   </div>
