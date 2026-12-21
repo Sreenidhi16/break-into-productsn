@@ -1012,11 +1012,6 @@
   .ws-card ul { list-style: none; display: flex; flex-direction: column; gap: 6px; }
   .ws-card li { font-size: 0.88rem; color: var(--muted); line-height: 1.5; padding-left: 16px; position: relative; }
   .ws-card li::before { content: '•'; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
-  .ws-takeaway {
-    margin-top: 16px; font-size: 0.84rem; line-height: 1.5; color: var(--ink);
-    background: var(--cream); border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px;
-  }
-  .ws-takeaway strong { color: var(--accent); }
   .ws-format {
     margin-top: 20px; background: white; border: 1px solid var(--border); border-radius: 16px;
     padding: 18px 24px; font-size: 0.9rem; color: var(--muted); line-height: 1.6;
@@ -1231,25 +1226,27 @@
 <!-- TICKER -->
 <div class="ticker-wrap">
   <div class="ticker">
-    <span>Product Manager</span><span class="dot">✦</span>
+    <span>Product Management</span><span class="dot">✦</span>
+    <span>AI in Product Day to Day</span><span class="dot">✦</span>
+    <span>AI Workshops 1:1</span><span class="dot">✦</span>
     <span>Product Owner</span><span class="dot">✦</span>
     <span>Business Analyst</span><span class="dot">✦</span>
-    <span>Mock Interviews</span><span class="dot">✦</span>
-    <span>Resume Reviews</span><span class="dot">✦</span>
-    <span>AI Workshop</span><span class="dot">✦</span>
-    <span>Agile Frameworks</span><span class="dot">✦</span>
-    <span>AI Product Management</span><span class="dot">✦</span>
-    <span>Career Roadmaps</span><span class="dot">✦</span>
+    <span>Product Management</span><span class="dot">✦</span>
+    <span>AI in Product Day to Day</span><span class="dot">✦</span>
+    <span>AI Workshops 1:1</span><span class="dot">✦</span>
+    <span>Product Owner</span><span class="dot">✦</span>
+    <span>Business Analyst</span><span class="dot">✦</span>
     <!-- duplicate for seamless loop -->
-    <span>Product Manager</span><span class="dot">✦</span>
+    <span>Product Management</span><span class="dot">✦</span>
+    <span>AI in Product Day to Day</span><span class="dot">✦</span>
+    <span>AI Workshops 1:1</span><span class="dot">✦</span>
     <span>Product Owner</span><span class="dot">✦</span>
     <span>Business Analyst</span><span class="dot">✦</span>
-    <span>Mock Interviews</span><span class="dot">✦</span>
-    <span>Resume Reviews</span><span class="dot">✦</span>
-    <span>AI Workshop</span><span class="dot">✦</span>
-    <span>Agile Frameworks</span><span class="dot">✦</span>
-    <span>AI Product Management</span><span class="dot">✦</span>
-    <span>Career Roadmaps</span><span class="dot">✦</span>
+    <span>Product Management</span><span class="dot">✦</span>
+    <span>AI in Product Day to Day</span><span class="dot">✦</span>
+    <span>AI Workshops 1:1</span><span class="dot">✦</span>
+    <span>Product Owner</span><span class="dot">✦</span>
+    <span>Business Analyst</span><span class="dot">✦</span>
   </div>
 </div>
 
@@ -1511,7 +1508,7 @@
   <div class="section-inner">
     <span class="section-label">AI Workshop</span>
     <h2 class="section-title">AI for the everyday<br>product person</h2>
-    <p class="section-sub">A 4-hour, hands-on workshop that turns AI from a buzzword into a working skill: concepts in plain words, everyday examples, and exercises you do live.</p>
+    <p class="section-sub">A 4-hour, hands-on workshop that turns AI from a buzzword into a working skill: concepts in plain words, everyday examples, and exercises you do live. You also build your own product with AI along the way.</p>
 
     <div class="workshop-grid">
       <div class="ws-card">
@@ -1524,7 +1521,6 @@
           <li>Why the same question can give different answers, and wrong ones that sound confident</li>
           <li>Where LLMs fall short (hallucination, bias, harmful output, no company context, frozen knowledge) and what a PM does about each</li>
         </ul>
-        <div class="ws-takeaway"><strong>Takeaway:</strong> outputs are probabilistic. Put rules and maths in code, and use evals to test.</div>
       </div>
       <div class="ws-card">
         <span class="ws-hour">Hour 2</span>
@@ -1536,31 +1532,30 @@
           <li>The enterprise ladder, from a plain LLM to agentic AI</li>
           <li>Build versus partner, and where humans stay in control</li>
         </ul>
-        <div class="ws-takeaway"><strong>Takeaway:</strong> agents can work across messy systems with clear business rules, and humans approve the risky steps.</div>
       </div>
       <div class="ws-card">
         <span class="ws-hour">Hour 3</span>
         <h3>Safe and provable</h3>
-        <p class="ws-topics">Requirements, evals, testing, governance, trust</p>
+        <p class="ws-topics">Requirements, evals, testing, governance, trust and building with AI</p>
         <ul>
           <li>Writing AI requirements: define "good enough" with numbers and behaviour</li>
           <li>Evals and AI testing: ranges, consistency, edge and adversarial inputs</li>
           <li>Guardrails, governance and designing for trust</li>
           <li>How much autonomy to give AI: fully autonomous, human-in-the-loop, human-on-the-loop</li>
+          <li>Start building your own product with AI: turn an idea into a working prototype using AI tools</li>
         </ul>
-        <div class="ws-takeaway"><strong>Takeaway:</strong> your role shifts from doing to directing: set goals, policies and guardrails, supervise exceptions, then validate and improve.</div>
       </div>
       <div class="ws-card">
         <span class="ws-hour">Hour 4</span>
         <h3>Own it, show it</h3>
-        <p class="ws-topics">Product ownership, metrics, resume</p>
+        <p class="ws-topics">Product ownership, metrics, resume and launching your AI-built product</p>
         <ul>
           <li>AI product ownership: own the outcome, not just the feature (quality bar, data, risk, cost)</li>
           <li>The human + AI split, and feedback loops that make the product smarter</li>
           <li>Metrics beyond clicks: outcome, quality, trust and cost</li>
+          <li>Finish and present the product you built with AI, with the metrics and safeguards behind it</li>
           <li>Turn it into your career story with a resume bullet formula: Action + AI technique + measured result + safeguard</li>
         </ul>
-        <div class="ws-takeaway"><strong>Takeaway:</strong> trial is not adoption. Measure what matters, and only claim numbers you can prove.</div>
       </div>
     </div>
 
